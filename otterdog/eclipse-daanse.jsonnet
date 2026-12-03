@@ -167,6 +167,9 @@ orgs.newOrg('technology.daanse', 'eclipse-daanse') {
         'javascript-typescript',
       ],
     },
+    newDaanseRepo('org.eclipse.daanse.ai') {
+      description: "Repository for the ai components",
+    },
     newDaanseRepo('org.eclipse.daanse.board.model') {
       description: "Repository for the models of the board components",
     },
