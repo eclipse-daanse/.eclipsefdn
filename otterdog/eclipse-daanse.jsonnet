@@ -225,6 +225,9 @@ orgs.newOrg('technology.daanse', 'eclipse-daanse') {
     newDaanseRepo('org.eclipse.daanse.olap') {
       description: "Repository for the olap",
     },
+    newDaanseRepo('org.eclipse.daanse.olap.connector.cwm.daanse.olap') {
+      description: "Repository for the olap",
+    },
     newDaanseRepo('org.eclipse.daanse.odata') {
       description: "Repository for the odata",
     },
